@@ -1,0 +1,93 @@
+{
+  "weight_seed": 20261228,
+  "weight_range": [
+    1,
+    200
+  ],
+  "graphs": {
+    "fe_rotor": {
+      "source_url": "https://suitesparse-collection-website.herokuapp.com/MM/DIMACS10/fe_rotor.tar.gz",
+      "n": 99617,
+      "m": 662431,
+      "isolated": 0,
+      "wsum": 9992123,
+      "sha256": {
+        "raw": "638ac52cb40896689cef15d687560a43415714b3e5445f2acc17dcb4ca1dd4bb",
+        "node_weights.txt": "8fdb2c78137e24121fcb795d36f914af685ffa77b3b99fcf2ebcb07bfbb78f1c",
+        "conflict_graph.txt": "f2c094c4a6e7fdeac19b140d4cd020dda95154b8354aec34dc6fc8e57be95610",
+        "node_mapping.txt": "cee37f5ed492a683dd76d4a63143500dc112c8d9ae32c0ca1abbc0a0d424fcdd",
+        "fe_rotor.graph": "50f586ba5f6f6eb37a82d5e3cd19e693c8e4573cb0c2427d1e8650a41ae71cd3"
+      }
+    },
+    "fe_ocean": {
+      "source_url": "https://suitesparse-collection-website.herokuapp.com/MM/DIMACS10/fe_ocean.tar.gz",
+      "n": 143437,
+      "m": 409593,
+      "isolated": 0,
+      "wsum": 14382242,
+      "sha256": {
+        "raw": "94af40097c5111353b561a45394b26cddb169fcf73d9aac79b5f9a996fdc56c8",
+        "node_weights.txt": "76ada7637b8338a6f55ab1e63cb11a8245cc15e7c93e86dbcd3f0346fba71291",
+        "conflict_graph.txt": "083debb60ef14b157454449542409560b39138c3dc2202ad4c4e014ecd613980",
+        "node_mapping.txt": "c9e26196185bc2bcf8114fa692285f3343a74f46ae7f94ef607dc59abf020cf0",
+        "fe_ocean.graph": "a7b1320c5fff1974b08aa147fd3362b9a272159f35f011e3b3edffcbbe1e8886"
+      }
+    },
+    "ga2010": {
+      "source_url": "https://suitesparse-collection-website.herokuapp.com/MM/DIMACS10/ga2010.tar.gz",
+      "n": 291086,
+      "m": 709028,
+      "isolated": 0,
+      "wsum": 29211165,
+      "sha256": {
+        "raw": "83e9804314628c73472bc8873f4ed19db2a5a913a4285fc33692e4b87f326a29",
+        "node_weights.txt": "e550805c785d3c38ffb6866cf17f5b7dc72c9e82af67a189798da2b10a7e269e",
+        "conflict_graph.txt": "5d609c92e9d48137810a8f96810cf23662b57f556f3c7b573d3a9322c6377f30",
+        "node_mapping.txt": "80ca0199ed704d763401610d65e051b917d0b183eff4410b806de9893eaeb68c",
+        "ga2010.graph": "4f948365a315d20c29ea1b893f6f4b9cae120fe2314074fe822af8ab7c60dc3b"
+      }
+    },
+    "web-BerkStan": {
+      "source_url": "https://snap.stanford.edu/data/web-BerkStan.txt.gz",
+      "n": 685230,
+      "m": 6649470,
+      "isolated": 0,
+      "wsum": 68824772,
+      "sha256": {
+        "raw": "760a1de92b8f5a68616254f1eafce337cc924a095c0af636a0337294a27fbb1b",
+        "node_weights.txt": "cbbf4d079365a973d24b5ba1d0129a9036761ac3d834cfa6ba0527e3f73df227",
+        "conflict_graph.txt": "0a53178090515f0bfa44168210d26875cdb5afa0a08f3953f23e6aa54be69043",
+        "node_mapping.txt": "0766d9b94ff2f2b1bbd821b04f0f7647e1a8be99b44f89185c7e26eebde2d868",
+        "web-BerkStan.graph": "f32fdb2f5452531bdebe37afd7f3992ec2410d2216f4c7133a6ee9d883123fc8"
+      }
+    },
+    "roadNet-PA": {
+      "source_url": "https://snap.stanford.edu/data/roadNet-PA.txt.gz",
+      "n": 1088092,
+      "m": 1541898,
+      "isolated": 0,
+      "wsum": 109290872,
+      "sha256": {
+        "raw": "450b8733635d887466a2b96b26411f6e62caf7006f8a264f59cf9b5d75cdf549",
+        "node_weights.txt": "26a7223502d5f39e3c387e245eded5a8949679503cb7a68efe215f0e6ee88748",
+        "conflict_graph.txt": "c74495219d8bd6ffc4680e32492c1024b6566a713dfe525a382a183444c72599",
+        "node_mapping.txt": "bb1d31447169c1d65abd4dc97191fe2886162fcd2d4cd94ad70a279d30513f2f",
+        "roadNet-PA.graph": "bd701abffc2f3cf28f8fe9766b42e50fc2e0c91498852e1673bc7c4e1755e4bc"
+      }
+    },
+    "as-Skitter": {
+      "source_url": "https://snap.stanford.edu/data/as-skitter.txt.gz",
+      "n": 1696415,
+      "m": 11095298,
+      "isolated": 0,
+      "wsum": 170365780,
+      "sha256": {
+        "raw": "743d4f91fbcbcace4a70d44d1190fe75869faa1398d3eb73bb2d7663c2417510",
+        "node_weights.txt": "4c13f72b6d367408aa1ea59a4a1b2d377861fd719f818af62074c0e7ce0b3888",
+        "conflict_graph.txt": "d4f0bf1a22487ac2a385cb079c3b4e87dfda1a278136e1e78111723de6789f43",
+        "node_mapping.txt": "ca5a43dab961d48e2c6586688bcc726856a4ed6f1bff04cfe6a461a4777a5c6b",
+        "as-Skitter.graph": "ec8be2a4f120b11ea22dc25a6f01c91110f40ca43fedf6651bba822978b70b42"
+      }
+    }
+  }
+}

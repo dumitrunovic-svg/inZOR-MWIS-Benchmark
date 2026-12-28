@@ -1,0 +1,53 @@
+{
+  "weight_seed": 20261228,
+  "graphs": {
+    "fe_tooth": {
+      "type": "calcul ingineresc 3D",
+      "url": "https://suitesparse-collection-website.herokuapp.com/MM/DIMACS10/fe_tooth.tar.gz",
+      "n": 78136,
+      "m": 452591,
+      "sum_w": 7846822,
+      "sha256": {
+        "node_weights.txt": "c0e51c820e130c1591d19d4c0cf8d8bee651a785c560a3b4f44481377e3f2cb5",
+        "conflict_graph.txt": "6b51467cb492c60390e4ce6f1b09da3c35380b442f0a21cc5a65fd92242b1adc",
+        "fe_tooth.graph": "3f791533473828443275dfc0e74e77fb88580c5be618e2070e11c2153c1d1992"
+      }
+    },
+    "com-Youtube": {
+      "type": "re\u021bea social\u0103",
+      "url": "https://snap.stanford.edu/data/bigdata/communities/com-youtube.ungraph.txt.gz",
+      "n": 1134890,
+      "m": 2987624,
+      "sum_w": 114113076,
+      "sha256": {
+        "node_weights.txt": "d1c069e31ba2c3f9c0171a5c334550b169ffb3245023a31dbc9bffce0eff080f",
+        "conflict_graph.txt": "1a8554c30da277b15c27b7a38303916eb6901363f332ec78a28de0a9811ddb71",
+        "com-Youtube.graph": "7fada33e529c55133dd9c5910c1292e8d245d2807a11445451a2309e5e030a6d"
+      }
+    },
+    "roadNet-CA": {
+      "type": "drumuri (>1.5M)",
+      "url": "https://snap.stanford.edu/data/roadNet-CA.txt.gz",
+      "n": 1965206,
+      "m": 2766607,
+      "sum_w": 197558599,
+      "sha256": {
+        "node_weights.txt": "a5707c51f6651964219a8ea9dc50d291ffea26c1b2557fe146f5f4cd7b495dcf",
+        "conflict_graph.txt": "efc28aed18022c0f9ba1751ac8c1d2230020577917e23270fe79880975518de4",
+        "roadNet-CA.graph": "d5942e24c6e5631520ce3889b578f2780343508a2914a783eeb0b14b513dd0c5"
+      }
+    },
+    "web-Google": {
+      "type": "pagini web",
+      "url": "https://snap.stanford.edu/data/web-Google.txt.gz",
+      "n": 875713,
+      "m": 4322051,
+      "sum_w": 88065189,
+      "sha256": {
+        "node_weights.txt": "bbd8f06ae7d26713b74ff6b26233706f6e4214cd00bfb445c8d612b3094bc0d9",
+        "conflict_graph.txt": "4cca43ba2a02b765ebfdcbf2f658586a3220d21e498d5051aa93e0bd78187787",
+        "web-Google.graph": "0f367fdbfbe5d9b1fd1ecfca696a0d5130eac58c3ff38d3503613f0b8273744f"
+      }
+    }
+  }
+}
