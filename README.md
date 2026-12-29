@@ -17,7 +17,7 @@ All local runs execute on a single pinned CPU core (`OMP_NUM_THREADS=1`, cold st
 ## Links & Artifacts
 
 - **Zenodo Record (v1.0 — PDF + 153 verified `.sol` certificates + raw logs):** [doi:10.5281/zenodo.25726240](https://doi.org/10.5281/zenodo.25726240) (Concept DOI: [doi:10.5281/zenodo.25726239](https://doi.org/10.5281/zenodo.25726239))
-- **Interactive 6-Minute Single-Core Trace (`CR-S-L-4`, vs. Heidelberg Bregman-Sinkhorn):** [Live visualization](https://dumitrunovic-svg.github.io/inZOR-ND/tests/inzor_mwis/cr_s_l_4_6min_race.html)
+- **Interactive 4-Way 6-Minute Trace & Memory (`CR-S-L-4`, vs. EpicCO, CHILS, Heidelberg BS):** [Live visualization](https://dumitrunovic-svg.github.io/inZOR-ND/tests/inzor_mwis/cr_s_l_4_6min_race.html)
 - **Technical Report PDF:** [`inZOR-MWIS_Benchmarking_2026_Novic.pdf`](./inZOR-MWIS_Benchmarking_2026_Novic.pdf)
 - **Verified Summary JSON:** [`paper_verified_metrics.json`](./paper_verified_metrics.json)
 - **Standalone 64-bit Verifier:** [`verify_mwis.cpp`](./verify_mwis.cpp)
