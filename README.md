@@ -78,3 +78,9 @@ g++ -std=c++17 -O3 verify_mwis.cpp -o verify_mwis
 ```
 
 Input graph URLs, deterministic weighting seed (`20261228`, uniform integers in `[1, 200]` for unweighted SuiteSparse/SNAP graphs), and SHA-256 digests are recorded in [`manifests/`](./manifests/).
+
+---
+
+## Related Work
+
+- **Quaternary edit-distance codes `E_4(n, 3)` (`n = 7..10`):** Lower bounds obtained with `inZOR-NwinsPack` (developed from `inZOR-MWIS`): `E_4(7, 3) >= 370`, `E_4(8, 3) >= 1,168`, `E_4(9, 3) >= 3,786`, `E_4(10, 3) >= 12,625`. [GitHub Repo (`inZOR-NwinsPack-EditCodes`)](https://github.com/dumitrunovic-svg/inZOR-NwinsPack-EditCodes) · [Zenodo DOI (`10.5281/zenodo.25793483`)](https://doi.org/10.5281/zenodo.25793483) · [Interactive Page](https://dumitrunovic-svg.github.io/inZOR-ND/tests/inzor_mwis/edit_codes_e4_n3_10_race.html)
